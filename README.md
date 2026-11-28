@@ -1,9 +1,4 @@
-# MEC Structural V1.1 — pré-dimensionamento
-Publicação: extraia os arquivos na raiz do repositório GitHub Pages. Mantenha engine.js, manifest, ícones e sw.js junto de index.html. Abra o site HTTPS e atualize a página. No Safari, use Compartilhar > Adicionar à Tela de Início.
-
-Modelo elástico de viga prismática, cargas uniformizadas e carga pontual no meio do vão. Seção idealizada sem raios. Torção Saint-Venant. Esforço axial estimado conservadoramente pela resultante longitudinal total; não representa distribuição real de reações axiais. Guarda-corpo: ação isolada transversal, sem combinação simultânea com ocupação; excentricidade permanente de um lado incluída. Frequências locais desacopladas, sem aceleração ou conforto. Euler e esbeltez são triagem, não verificações normativas de resistência. Coeficientes e cargas iniciais são exemplos editáveis, não valores certificados. Referências ABNT NBR 6120, 8681, 8800, 16239 e AISC DG11 (2016) precisam de conferência de aplicabilidade. Não utilizar para liberar fabricação. Sem análise de ligações, degraus, empenamento ou interação normativa completa.
-
-Validação executada: sintaxe JS e sete verificações analíticas (momento e flecha biapoiada e biengastada, torção com uma e duas restrições, frequências positivas). Não testado em Safari/iPad real nem validado por software independente. Repositório remoto não acessado; base local utilizada. O módulo anterior de degrau individual foi retirado do escopo desta versão.
-
-
-V1.1.1: revisão visual SVG offline, sem alteração do motor. Figuras esquemáticas; biblioteca mantém os valores indicativos anteriores.
+# MEC Structural V1.2
+Substitua os arquivos da raiz do GitHub Pages pelos arquivos deste pacote. O endereço permanece o mesmo. A cache offline foi atualizada.
+Novidades: quadro tubular, massa integrada opcional, triagem de longarina isolada, resultados consolidados, memorial A4 via impressão do navegador, logotipo PNG/JPG até 5 MB salvo no JSON. O ícone original do software aparece à direita. No iPad, use a prévia de impressão e Compartilhar para salvar PDF.
+Limitações: não é análise de grelha; soldas, ligações, piso, estabilidade normativa, conforto dinâmico e combinações normativas completas pendentes. Os limites de flecha são indicativos. Não libera fabricação. O motor central é o mesmo da V1.1.1. Projetos antigos abrem com integração de massa desativada para preservar entradas manuais. Paginação física depende do navegador; rodapé indica seção, não número físico. Teste em Safari/iPad ainda necessário.
